@@ -50,5 +50,5 @@ Made by **Azon Bonifacio** · [Portfolio](https://zoninja.github.io/Portfolio/)
 * **Bird facts:** [All About Birds](https://www.allaboutbirds.org/), Cornell Lab of Ornithology
 * **Bird calls:** [Xeno-Canto](https://xeno-canto.org/)
 * **Musical notes:** [OnlineSequencer.net](https://onlinesequencer.net/)
-* **Sound effects (sparkle and break):** [[Freesound.org](https://freesound.org/)
+* **Sound effects:** [[Freesound.org](https://freesound.org/)
 * **Font:** [IM Fell English](https://fonts.google.com/specimen/IM+Fell+English) by Igino Marini, via Google Fonts
